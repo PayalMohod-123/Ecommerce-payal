@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> Myshop </title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+
+	<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+
+<!-- header section -->
+
+<nav class="navbar navbar-expand-lg bg-custom">
+  <a class="navbar-brand text-light" href="#"> <img src="images/logo.png">Myshop </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarText">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#"><i class="bi bi-house-door-fill"></i> Home <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#"><i class="bi bi-bag-dash-fill"></i> Shop </a>
+      </li>
+<li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          <i class="bi bi-bookmark-check-fill"></i> Category
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+          <a class="dropdown-item" href="#">Electronics</a>
+          <a class="dropdown-item" href="#">Furniture</a>
+          <a class="dropdown-item" href="#">Fashion</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#"> <i class="bi bi-file-earmark-person-fill"></i> About Us </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#"> <i class="bi bi-telephone-fill"></i> Contact Us </a>
+      </li>
+    </ul>
+    <span class="navbar-text">
+      <button class="btn btn-success" data-target="#registermodal" data-toggle="modal"> <i class="bi bi-person-fill-add"></i> Register </button> &nbsp;
+      <button class="btn btn-success" data-target="#loginmodal" data-toggle="modal"> <i class="bi bi-box-arrow-in-right"></i> Login </button>
+    </span>
+  </div>
+</nav>
+<!-- end of header section -->
+
+<!-- hero section -->
+<div class="jumbotron bg-custom" id="hero">
+  <div class="row justify-content-around align-item-center">
+    <div>
+            <h1> Special Discount ! Diwali Offer </h1>
+        <h2> Check Category - <span id="changetext"> </span> </h2> 
+        <p> Shop now for best deals discount on multiple products.
+        Hurry up its time to upgrade your fashion.</p>
+        <button class="btn btn-success"><i class="bi bi-bag-dash-fill"></i> Shop Now </button>
+    </div>
+
+    <div>
+       <img src="images/background.png">
+    </div>
+  </div>
+</div>
+<!-- end of hero section -->
+
+<!-- Rating section -->
+<div class="container" id="rating">
+  <h1> Our <span> Rating </span> </h1>
+  <hr width="250px" class="bg-danger">
+  <div class="row text-center my-5">
+    <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/facebook.png">
+        </div>
+        <div class="card-footer">
+          <h4> Rating 4.9 </h4>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/google.png">
+        </div>
+        <div class="card-footer">
+         <h4> Rating 4.0 </h4>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star"></i> 
+        </div>
+      </div>
+    </div>
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/google.png">
+        </div>
+        <div class="card-footer">
+          <h4> Rating 5.0 </h4>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+        </div>
+      </div>
+    </div>
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/facebook.png">
+        </div>
+        <div class="card-footer">
+          <h4> Rating 4.9 </h4>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-fill"></i>
+          <i class="bi bi-star-half"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- end of rating section -->
+
+<!-- Product section -->
+
+<div class="container" id="product">
+  <h1> Our <span> Products </span> </h1>
+  <hr width="250px" class="bg-danger">
+  <div class="row my-5">
+
+    <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/s1.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 1 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/s2.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 2 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/s3.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 3 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/s4.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 4 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> 
+
+   <!-- end of first row -->
+
+   <div class="row my-5">
+
+    <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/h1.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 5 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/h2.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 6 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/h3.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 7 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <img src="images/h4.png" class="img-fluid">
+          <div class="text-center">
+            <h3> Shirt 8 </h3>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+        </div>
+
+          <div>
+            <span id="price"> $100 </span>
+            <span id="addicon"> <img src="images/add.png"> </span>
+          </div>
+
+          <div id="overlay">
+            <img src="images/cart.png">
+            <img src="images/heart.png">
+            <img src="images/eye.png">
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+<!-- end of second row -->
+</div>
+<!-- end of product section -->
+
+<!-- Paragraph section -->
+<div class="container" id="about">
+  <h1 class="mt-5"> About <span>Ecommerce App </span> </h1>
+  <hr width="400px" class="bg-danger">
+  <div class="row content-container text-center">
+    <div class="col-md-6">
+      <div>
+        <img src="images/bg.png">
+      </div>
+    </div>
+      <div class="col-md-6">
+        <div>
+            <h2> Ecommerce App </h2>
+            <p>E-commerce is the buying and selling of goods or services over the internet. It has become an increasingly popular way to shop, as it is convenient and often cheaper than traditional brick-and-mortar stores. E-commerce also offers a wider selection of goods and services than most physical stores. There are several reasons why e-commerce is so popular.First, it is convenient. Customers can shop at any time of day or night from the comfort of their own homes.</p> 
+        </div>
+      </div>
+  </div>
+</div>
+<!-- end of paragraph section -->
+
+
+<!-- Slides section -->
+
+<div class="container mt-5" id="pride">
+    <h2 class="text-center mb-4">Our <span> Pride </span> Products</h2>
+    <hr width="400px" class="bg-danger">
+
+    <div class="scrolling-wrapper">
+        
+        <div class="card product-card">
+            <img src="images/p1.png" class="card-img-top" alt="Shoe 1">
+            <div class="card-body text-center">
+                <h5 class="card-title">Shoe 1</h5>
+                <p class="card-text">$99</p>
+                <a href="#" class="btn btn-primary btn-sm">Buy Now</a>
+            </div>
+        </div>
+
+        
+        <div class="card product-card">
+            <img src="images/p2.png" class="card-img-top" alt="Shoe 2">
+            <div class="card-body text-center">
+                <h5 class="card-title">Shoe 2</h5>
+                <p class="card-text">$89</p>
+                <a href="#" class="btn btn-primary btn-sm">Buy Now</a>
+            </div>
+        </div>
+
+        
+        <div class="card product-card">
+            <img src="images/p3.png" class="card-img-top" alt="Shoe 3">
+            <div class="card-body text-center">
+                <h5 class="card-title">Shoe 3</h5>
+                <p class="card-text">$79</p>
+                <a href="#" class="btn btn-primary btn-sm">Buy Now</a>
+            </div>
+        </div>
+
+        
+        <div class="card product-card">
+            <img src="images/p4.png" class="card-img-top" alt="Shoe 4">
+            <div class="card-body text-center">
+                <h5 class="card-title">Shoe 4</h5>
+                <p class="card-text">$109</p>
+                <a href="#" class="btn btn-primary btn-sm">Buy Now</a>
+            </div>
+        </div>
+
+        
+        <div class="card product-card">
+            <img src="images/p5.png" class="card-img-top" alt="Shoe 5">
+            <div class="card-body text-center">
+                <h5 class="card-title">Shoe 5</h5>
+                <p class="card-text">$119</p>
+                <a href="#" class="btn btn-primary btn-sm">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- end of slider section -->
+
+
+<!-- Rgister modal -->
+
+<div class="modal" id="registermodal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header"> <h3> Register </h3> </div>
+      <div class="modal-body">
+        <form>
+          <input type="text" placeholder="Fullname" class="form-control">
+          <input type="email" placeholder="Email ID" class="form-control">
+          <input type="password" placeholder="Password" class="form-control">
+          <input type="tel" placeholder="Contact" class="form-control">
+          <button class="btn btn-success"> Register </button>
+        </form>
+        <p class="mt-2"> Already have an account? <a href="#loginmodal" data-toggle="modal" data-dismiss="modal"> Sign in </a> </p>
+      </div>
+      <div class="modal-footer"> <button class="btn btn-danger" data-dismiss="modal"> Close </button> </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- end of register modal -->
+
+<!-- Login modal -->
+
+<div class="modal" id="loginmodal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header"> <h3> Login </h3> </div>
+      <div class="modal-body">
+        <form>
+          <input type="email" placeholder="Email ID" class="form-control">
+          <input type="password" placeholder="Password" class="form-control">
+          <button class="btn btn-success"> Login </button>
+        </form>
+        <p class="mt-2"> Do not have an account? <a href="#registermodal" data-toggle="modal" data-dismiss="modal"> Sign up </a> </p>
+      </div>
+      <div class="modal-footer"> <button class="btn btn-danger" data-dismiss="modal"> Close </button> </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- end of login modal -->
+
+
+
+
+
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+</body>
+</html>
